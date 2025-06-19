@@ -22,6 +22,7 @@
   - Algorithm descriptions
   - Reports
 - Docstrings: reStructured format
+- Diagram creation: diagrams.net (draw.io)
 
 ## Management
 - Project Management: GitHub Project
