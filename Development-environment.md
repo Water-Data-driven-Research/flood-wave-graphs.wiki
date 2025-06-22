@@ -53,8 +53,7 @@ Restart your machine and your docker is now RTU in PyCharm as well
 - Select `Docker` under `Build, Execution, Deployment` tab on the left-hand side
 - Select `Unix socket` then select `unix:///var/run/docker.soc` (This selects the native docker in your system)
 After this, the page should look like this:
-![image](https://github.com/ATIVIZIG-development/ovf-adattisztitas/assets/31046287/969edb94-db7c-4d68-82ed-2571e2e64ba3)
-
+![339978139-969edb94-db7c-4d68-82ed-2571e2e64ba3](https://github.com/user-attachments/assets/e2f4144b-36a7-47a9-a720-b2a3c8db8152)
 
 
 ### 1st step
@@ -64,7 +63,7 @@ After this, the page should look like this:
 
 If you did it right this page comes up:
 
-![image](https://github.com/ATIVIZIG-development/ovf-adattisztitas/assets/31046287/19a7e1d0-b814-42d9-ad68-45d675647da5)
+![339844854-19a7e1d0-b814-42d9-ad68-45d675647da5](https://github.com/user-attachments/assets/222f508d-4e8e-49ac-86b2-6364587f6ca3)
 
 ### 2nd step
 - Click to your current interpreter in the list on the left, and delete it with the `-` button.
@@ -76,7 +75,7 @@ If you did it right this page comes up:
 - Click `+` -> `On Docker...` 
 This page shows up:
 
-![image](https://github.com/ATIVIZIG-development/ovf-adattisztitas/assets/31046287/4df70c35-c537-4518-b07c-7f2c4879a62b)
+![339846910-4df70c35-c537-4518-b07c-7f2c4879a62b](https://github.com/user-attachments/assets/22dcf051-f380-40eb-a46a-c81a42f48ed1)
 
 - If the page is set exactly like the picture shows, you are good to go.
 > - If not, select `Build` and in the `Dockerfile` field write `Dockerfile` without extension
@@ -84,17 +83,17 @@ This page shows up:
 
 This picture should pop up:
 
-![image](https://github.com/ATIVIZIG-development/ovf-adattisztitas/assets/31046287/2f85fa60-a23e-44f4-ba83-358074052e92)
+![339848015-2f85fa60-a23e-44f4-ba83-358074052e92](https://github.com/user-attachments/assets/c937a78b-e9ef-44b8-bf8d-7682842a9276)
 
 ### 4th step
 - Take a nap, or make a fruit bowl, because it's gonna take a while, and you cant do anything in pycharm while this docker image is building.
 
 ### 5th step
 - Wait for the finish page:
-![image](https://github.com/ATIVIZIG-development/ovf-adattisztitas/assets/31046287/76c826fd-f04a-4b35-b723-f79ce895dc33)
-- Click `Next`
-This page shows up:
-![image](https://github.com/ATIVIZIG-development/ovf-adattisztitas/assets/31046287/fd2b849f-37ae-4f26-ac3a-69d3b44562d1)
+![339854150-76c826fd-f04a-4b35-b723-f79ce895dc33](https://github.com/user-attachments/assets/7ed6f968-75af-4060-ae52-ea08898cd7ea)
+
+- Click `Next` This page shows up:
+![339854452-fd2b849f-37ae-4f26-ac3a-69d3b44562d1](https://github.com/user-attachments/assets/cb9a20c2-4114-49f6-8e91-7a3dd024445e)
 
 - Select `System Interpreter`
 - Click `Create`
@@ -104,6 +103,6 @@ This page shows up:
 
 ### 7th step
 - After finish, check yur interpreter in the bottom left. It should look like this:
-![image](https://github.com/ATIVIZIG-development/ovf-adattisztitas/assets/31046287/6209f38e-705d-49f8-accf-46cabeffbbef)
+![339855923-6209f38e-705d-49f8-accf-46cabeffbbef](https://github.com/user-attachments/assets/25eed740-62aa-4a04-8f7c-a4b41b4967de)
 
 Done :)
