@@ -26,7 +26,7 @@ We want to build a docker file for basic system integrity check, because if ther
 
 ## Example
 
-![image](https://github.com/ATIVIZIG-development/ovf-adattisztitas/assets/31046287/08719c3a-834f-4495-8d69-682a053d102d)
+![343929000-08719c3a-834f-4495-8d69-682a053d102d](https://github.com/user-attachments/assets/6402eb16-dc27-41f4-add4-60364d88ada9)
 
 This is a bare example of a docker file we use for this CI action docker build test. I won't go into details, because the comments are speaking for themselves. The most important note in this dockerfile is the last row. 
 
@@ -40,7 +40,7 @@ This file is the core of the whole process, the holy grail of the blue whale. Th
 
 ## Example
 
-![image](https://github.com/ATIVIZIG-development/ovf-adattisztitas/assets/31046287/951d672f-e69f-4e77-a3e7-38b3643f7846)
+![343934894-951d672f-e69f-4e77-a3e7-38b3643f7846](https://github.com/user-attachments/assets/262b8c8a-9a2c-4720-ad10-964f495d5604)
 
 As you can see, the imports didn't fit on the screen sadly, but they are there. The imports in this case contains only those classes which we want to test. We are testing them by instantiating them, because they are loading the inner data structures within themselves into a member variable, thus if you can instantiate them, they are working correctly. 
 
