@@ -5,7 +5,7 @@ These `.yml` files are responsible for the GitHub Actions to work, and work the 
 
 ## Example
 
-![image](https://github.com/ATIVIZIG-development/ovf-adattisztitas/assets/31046287/f8e69b95-50ce-439f-9dce-384c17d71d0d)
+![343910712-f8e69b95-50ce-439f-9dce-384c17d71d0d](https://github.com/user-attachments/assets/a7e9f531-28bd-4d33-a9fb-249466cb827a)
 
 First, we are specifying the triggering event upon which it will run. (`on:`)
 
