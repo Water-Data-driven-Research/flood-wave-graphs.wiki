@@ -16,5 +16,20 @@ Then, the ``FloodWaveData`` preprocesses the data and saves them into the member
 ``GeneratedDataLoader`` loads and saves generated pickle files, such as the Flood Wave Graph.
 
 ## Graph building
+### GraphPreparer
+* ``find_vertices()``: runs through all time series and finds delta-peaks
+* ``find_edges()``: finds edges connecting delta-peaks
+
+Results are saved into the member variables of ``PreparerDataInterface``.
+
+### GraphBuilder
+* ``build_graph()``: creates the graph components
+
+Results are saved into the member variables of ``BuilderDataInterface``.
+
+### GraphManipulator
+* ``compose_graph()``: creates the Flood Wave Graph from components
+
+Results are saved into the member variables of ``GraphInterface``.
 
 ## Analysis
