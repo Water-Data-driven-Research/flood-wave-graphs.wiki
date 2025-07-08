@@ -9,6 +9,7 @@
 
 # Implementáció
 - branch megnyitása (ha nincs)
+  - nevezéktan: `dev/<branch-name>` (a branch neve `-`-ekkel legyen elválasztva)
 - branch linkelése az issue-hoz (Development)
 - implementáció: funkcionalitás, docstring-ek
 - PR létrehozása az implementáció kezdetén
