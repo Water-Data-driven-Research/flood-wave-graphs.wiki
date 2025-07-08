@@ -13,6 +13,8 @@ Then, the ``FloodWaveData`` preprocesses the data and saves them into the member
 * ``self.gauges``: list of gauges (regional numbers)
 * ``self.station_info``: ``{reg_number_1: {"life_interval": {"start": start_date, "end": end_date}, "null_point": null_point, "level_group": level_group}``
 
+``GeneratedDataLoader`` loads and saves generated pickle files, such as the Flood Wave Graph.
+
 ## Graph building
 
 ## Analysis
