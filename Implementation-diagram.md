@@ -37,7 +37,7 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 ### Graphical analysis
 ``FloodMapCreator`` constructs a weighted graph of given river sections, illustrating the number of flood waves between certain gauges.
 
-``PathAnalyzer`` counts flood waves and calculates propagation times between the gauges.
+``PathAnalyzer`` counts flood waves and calculates propagation times between given gauges.
 
 ### Statistical analysis
 ``StatisticalAnalyzer`` collects data and creates a list or pandasDataFrame of created data. The statistics are
