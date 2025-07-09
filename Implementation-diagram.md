@@ -1,4 +1,4 @@
-![Flood Wave Graph implementation diagram 1 0](https://github.com/user-attachments/assets/e998fef7-66c9-42ab-8380-9d65c5920015)
+![Flood Wave Graph implementation diagram 1 0](https://github.com/user-attachments/assets/a83b0e09-eb9b-41a8-a938-d5b06f0e28dd)
 
 # Description of classes
 ## Data handling
@@ -35,5 +35,14 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 
 ## Analysis
 ### Graphical analysis
+``FloodMapCreator`` constructs a weighted graph of given river sections, illustrating the number of flood waves between certain gauges.
+
+``PathAnalyzer`` counts flood waves and calculates propagation times between the gauges.
 
 ### Statistical analysis
+``StatisticalAnalyzer`` collects data and creates a list or pandasDataFrame of created data. The statistics are
+
+* flood wave velocities and their moving average
+* yearly flood wave data
+* low and high water level ratios
+* slope data, for which it utilizes an instance of ``SlopeCalculator``
