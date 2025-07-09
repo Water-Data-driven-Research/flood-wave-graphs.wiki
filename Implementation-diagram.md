@@ -1,4 +1,4 @@
-
+![Flood Wave Graph implementation diagram 1 0](https://github.com/user-attachments/assets/ba77043a-5b70-4b13-85c1-00ca7cda7577)
 
 # Description of classes
 ## Data handling
@@ -34,3 +34,6 @@ Results are saved into the member variables of ``FWGInterface``.
 Results are saved into the member variables of ``FloodWaveInterface``.
 
 ## Analysis
+### Graphical analysis
+
+### Statistical analysis
