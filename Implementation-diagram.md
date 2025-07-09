@@ -6,30 +6,31 @@ The ``DataDownloader`` downloads all necessary data from Google Drive.
 
 Then, the ``DataLoader`` loads the downloaded data.
 
-Then, the ``FloodWaveData`` preprocesses the data and saves them into the member variables of ``DataInterface``. The member variables are
+Then, the ``DataHandler`` preprocesses the data and saves them into the member variables of ``DataInterface``. The member variables are
 
 * ``self.time_series``: pandas DataFrame containing the time series
 * ``self.meta``: pandas DataFrame containing regional numbers, station names and kilometers
 * ``self.gauges``: list of gauges (regional numbers)
 * ``self.station_info``: ``{reg_number_1: {"life_interval": {"start": start_date, "end": end_date}, "null_point": null_point, "level_group": level_group}``
 
-``GeneratedDataLoader`` loads and saves generated pickle files, such as the Flood Wave Graph.
+``GeneratedDataLoader`` loads and saves generated files, such as the FWG.
 
 ## Graph building
-### ``GraphPreparer``
+### ``GraphDataGenerator``
 * ``find_vertices()``: runs through all time series and finds delta-peaks
 * ``find_edges()``: finds edges connecting delta-peaks
 
-Results are saved into the member variables of ``PreparerDataInterface``.
+Results used to create the graph are saved into the member variables of ``BuildingDataInterface``, while those used to analyze the created graph are saved into the member variables of ``VertexDataInterface``.
 
 ### ``GraphBuilder``
-* ``build_graph()``: creates the graph components
+* ``build_graph()``: constructs the FWG
 
-Results are saved into the member variables of ``BuilderDataInterface``.
+Results are saved into the member variables of ``FWGInterface``.
 
-### ``GraphManipulator``
-* ``compose_graph()``: creates the Flood Wave Graph from components
+### ``FloodWaveExtractor``
+* ``get_flood_waves()``: finds all flood waves in the graph
+* ``get_flood_waves_without_equivalence()``: finds all the elements of each flood wave equivalence class
 
-Results are saved into the member variables of ``GraphInterface``.
+Results are saved into the member variables of ``FloodWaveInterface``.
 
 ## Analysis
