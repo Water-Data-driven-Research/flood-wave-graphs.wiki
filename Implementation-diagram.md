@@ -40,7 +40,7 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 ``PathAnalyzer`` counts flood waves and calculates propagation times between given gauges.
 
 ### Statistical analysis
-``StatisticalAnalyzer`` collects data and creates a list or pandasDataFrame of created data. The statistics are
+``StatisticalAnalyzer`` collects data and generates either a list or pandas DataFrame of the computed statistics. The statistics are
 
 * flood wave velocities and their moving average
 * yearly flood wave data
