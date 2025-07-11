@@ -1,4 +1,4 @@
-![Flood Wave Graph implementation diagram 1 0 (transparent)](https://github.com/user-attachments/assets/3a425687-7d1f-4294-b012-7fa91db0337c)
+![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/e48bb193-4b87-421c-a5bc-8eaad83c1056)
 
 # Description of classes
 ## Data handling
