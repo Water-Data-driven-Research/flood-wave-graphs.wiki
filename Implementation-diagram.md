@@ -11,7 +11,7 @@ Then, the ``DataHandler`` preprocesses the data and saves them into the member v
 * ``self.time_series``: pandas DataFrame containing the time series
 * ``self.meta``: pandas DataFrame containing regional numbers, station names and kilometers
 * ``self.gauges``: list of gauges (regional numbers)
-* ``self.station_info``: ``{reg_number_1: {"life_interval": {"start": start_date, "end": end_date}, "null_point": null_point, "level_group": level_group}``
+* ``self.station_info``: ``{reg_number_1: {"life_interval": {"start": start_date, "end": end_date}, "null_point": null_point, "level_group": level_group}, ...}``
 
 ``GeneratedDataLoader`` loads and saves generated files, such as the FWG.
 
