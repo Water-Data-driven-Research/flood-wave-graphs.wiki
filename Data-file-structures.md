@@ -1,10 +1,10 @@
 ### `level_groups.json`
-- JSON file with **one value per station** (represented by regional numbers).
-  - Water level **below** this value is considered **low**.
-  - Water level **above** is considered **high**.
+- JSON file, with **one value per station** (represented by regional numbers).
+  - Water levels **below** this value are considered **low**.
+  - Water levels **above** are considered **high**.
 
 ### `measurement_data.csv`
-- CSV file with dates in the first column.
+- CSV file, with dates in the first column.
 - Water level data for stations is placed in columns, with the headers being regional numbers.
 
 ### `meta_data.csv`
