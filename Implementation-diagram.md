@@ -1,4 +1,4 @@
-![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/268a0236-a620-4428-8f8b-43852cc9fe7f)
+![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/b19171d8-8ff0-4fd7-b0fa-cfaada70193b)
 
 # Description of classes
 ## Data handling
@@ -17,10 +17,11 @@ Then, the ``DataHandler`` preprocesses the data and saves them into the member v
 
 ## Graph building
 ### ``GraphDataGenerator``
-* ``find_vertices()``: runs through all time series and finds delta-peaks
-* ``find_edges()``: finds edges connecting delta-peaks
+We instantiate and run the following classes:
+* ``DeltaPeakFinder``: runs through all time series and finds delta-peaks
+* ``EdgeFinder``: finds edges connecting delta-peaks
 
-Results used to create the graph are saved into the member variables of ``GraphDataInterface``, while those used to analyze the created graph are saved into the member variables of ``VertexDataInterface``.
+Intermediate vertex data is saved into the member variables of ``VertexDataInterface``, while edges are saved into the member variables of ``GraphDataInterface``.
 
 ### ``GraphBuilder``
 * ``build_graph()``: constructs the FWG
@@ -46,3 +47,6 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 * yearly flood wave data
 * low and high water level ratios
 * slope data, for which it utilizes an instance of ``SlopeCalculator``
+
+# Changelog
+- Moved finding delta-peaks and edges to separate classes (#10)
