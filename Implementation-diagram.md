@@ -1,4 +1,4 @@
-![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/b19171d8-8ff0-4fd7-b0fa-cfaada70193b)
+![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/4f8f7ac2-f0e3-4951-8e6e-417c0f8461de)
 
 # Description of classes
 ## Data handling
@@ -16,17 +16,14 @@ Then, the ``DataHandler`` preprocesses the data and saves them into the member v
 ``GeneratedDataLoader`` loads and saves generated files, such as the FWG.
 
 ## Graph building
-### ``GraphDataGenerator``
-We instantiate and run the following classes:
+### ``GraphBuilder``
+We first instantiate and run the following classes:
 * ``DeltaPeakFinder``: runs through all time series and finds delta-peaks
 * ``EdgeFinder``: finds edges connecting delta-peaks
 
-Intermediate vertex data is saved into the member variables of ``VertexDataInterface``, while edges are saved into the member variables of ``GraphDataInterface``.
+Intermediate vertex data is saved into the member variables of ``VertexDataInterface``, while edges are saved into the member variable of ``EdgeInterface``.
 
-### ``GraphBuilder``
-* ``build_graph()``: constructs the FWG
-
-Results are saved into the member variables of ``FWGInterface``.
+Then we construct the graph in ``build_graph``, and save it into the member variable of ``FWGInterface``.
 
 ### ``FloodWaveExtractor``
 * ``get_flood_waves()``: finds all flood waves in the graph
@@ -49,4 +46,5 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 * slope data, for which it utilizes an instance of ``SlopeCalculator``
 
 # Changelog
+- United graph data generation and graph building responsibilities (#10)
 - Moved finding delta-peaks and edges to separate classes (#10)
