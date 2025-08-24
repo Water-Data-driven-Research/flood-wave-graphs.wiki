@@ -23,7 +23,7 @@ We first instantiate and run the following classes:
 
 Intermediate vertex data is saved into the member variables of ``VertexDataInterface``, while edges are saved into the member variable of ``EdgeInterface``.
 
-Then we construct the graph in ``build_graph``, and save it into the member variable of ``FWGInterface``.
+Then, we construct the graph in ``build_graph``, and save it into the member variable of ``FWGInterface``.
 
 ### ``FloodWaveExtractor``
 * ``get_flood_waves()``: finds all flood waves in the graph
