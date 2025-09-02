@@ -1,8 +1,8 @@
-![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/0970ff6b-b9e3-4ef1-a04d-f2101abf66e5)
+![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/0cb21ab7-6a47-4311-9a0c-09d5cd17c202)
 
 # Description of classes
 ## Data handling
-The ``DataDownloader`` downloads all necessary data from Google Drive.
+The ``DataDownloader`` downloads all necessary data from Google Drive by inheriting its core functionality from `DataDownloaderBase`.
 
 Then, the ``DataLoader`` loads the downloaded data.
 
@@ -46,5 +46,6 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 * slope data, for which it utilizes an instance of ``SlopeCalculator``
 
 # Changelog
+- Reworked data downloading process to accomodate other files. (#31)
 - United graph data generation and graph building responsibilities (#10)
 - Moved finding delta-peaks and edges to separate classes (#10)
