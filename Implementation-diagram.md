@@ -51,6 +51,6 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 # Changelog
 - Added graph filtering capabilities (#20)
 - Moved wave extraction to separate module (#20)
-- Reworked data downloading process to accomodate other files. (#31)
+- Reworked data downloading process to accomodate other files (#31)
 - United graph data generation and graph building responsibilities (#10)
 - Moved finding delta-peaks and edges to separate classes (#10)
