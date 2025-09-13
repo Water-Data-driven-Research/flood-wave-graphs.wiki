@@ -1,4 +1,4 @@
-![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/0cb21ab7-6a47-4311-9a0c-09d5cd17c202)
+![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/110c4ffc-1942-4117-971a-09d5c71d8f58)
 
 # Description of classes
 ## Data handling
@@ -25,11 +25,14 @@ Intermediate vertex data is saved into the member variables of ``VertexDataInter
 
 Then, we construct the graph in ``build_graph()`` and save it into the member variable of ``FWGInterface``.
 
+## Graph manipulation
 ### ``FloodWaveExtractor``
-* ``get_flood_waves()``: finds all flood waves in the graph
-* ``get_flood_waves_without_equivalence()``: finds all the elements of each flood wave equivalence class
+* ``get_flood_waves()``: finds all flood waves in the graph, with options for taking equivalence into account
+* ``build_wave_graph()``: creates a graph object from found waves for visualization purposes
 
 Results are saved into the member variables of ``FloodWaveInterface``.
+
+``FWGFilter`` allows for temporal and spacial filtering of the FWG.
 
 ## Analysis
 ### Graphical analysis
@@ -46,6 +49,8 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 * slope data, for which it utilizes an instance of ``SlopeCalculator``
 
 # Changelog
+- Added graph filtering capabilities (#20)
+- Moved wave extraction to separate module (#20)
 - Reworked data downloading process to accomodate other files. (#31)
 - United graph data generation and graph building responsibilities (#10)
 - Moved finding delta-peaks and edges to separate classes (#10)
