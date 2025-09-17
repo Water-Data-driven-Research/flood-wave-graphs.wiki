@@ -49,8 +49,8 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 * slope data, for which it utilizes an instance of ``SlopeCalculator``
 
 # Changelog
-- Added graph filtering capabilities (#20)
-- Moved wave extraction to separate module (#20)
-- Reworked data downloading process to accomodate other files (#31)
-- United graph data generation and graph building responsibilities (#10)
-- Moved finding delta-peaks and edges to separate classes (#10)
+- Added graph filtering capabilities ([#20](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/20))
+- Moved wave extraction to separate module ([#20](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/20))
+- Reworked data downloading process to accommodate other files ([#31](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/31))
+- United graph data generation and graph building responsibilities ([#10](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/10))
+- Moved finding delta-peaks and edges to separate classes ([#10](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/10))
