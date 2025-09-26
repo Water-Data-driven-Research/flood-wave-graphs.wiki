@@ -1,4 +1,4 @@
-![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/110c4ffc-1942-4117-971a-09d5c71d8f58)
+![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/7deced3e-3534-4400-94ab-b93c67d6a2ea)
 
 # Description of classes
 ## Data handling
@@ -34,6 +34,8 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 
 ``FWGFilter`` allows for temporal and spacial filtering of the FWG.
 
+``FloodWaveUtils`` provides means to find filtered flood waves.
+
 ## Analysis
 ### Graphical analysis
 ``FloodMapCreator`` constructs a weighted graph of given river sections, illustrating the number of flood waves between certain gauges.
@@ -43,12 +45,13 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 ### Statistical analysis
 ``StatisticalAnalyzer`` collects data and generates either a list or pandas DataFrame of the computed statistics. The statistics are
 
-* flood wave velocities and their moving average
-* yearly flood wave data
+* yearly and quarterly flood wave counts
+* yearly and quarterly propagation time statistics
 * low and high water level ratios
 * slope data, for which it utilizes an instance of ``SlopeCalculator``
 
 # Changelog
+- Added class for general flood wave filtering purposes ([#23](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/23))
 - Added graph filtering capabilities ([#20](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/20))
 - Moved wave extraction to separate module ([#20](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/20))
 - Reworked data downloading process to accommodate other files ([#31](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/31))
