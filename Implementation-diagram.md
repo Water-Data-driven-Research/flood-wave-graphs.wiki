@@ -1,4 +1,4 @@
-![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/6faeaa25-1107-4b3c-aed3-e421f9967eef)
+![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/a53a96f7-311a-4d3d-a683-bf5c19f88ed9)
 
 # Description of classes
 ## Data handling
@@ -34,7 +34,7 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 
 ``FWGFilter`` allows for temporal and spacial filtering of the FWG.
 
-``FloodWaveUtils`` provides means to find filtered flood waves.
+``FloodWaveFilter`` provides means to find filtered flood waves.
 
 ## Analysis
 ### Graphical analysis
