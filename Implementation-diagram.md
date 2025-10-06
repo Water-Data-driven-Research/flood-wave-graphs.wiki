@@ -1,4 +1,4 @@
-![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/a53a96f7-311a-4d3d-a683-bf5c19f88ed9)
+![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/8d4c74d4-e906-4791-ba4e-8968f27146c5)
 
 # Description of classes
 ## Data handling
@@ -43,14 +43,15 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 ``PathAnalyzer`` counts flood waves and calculates propagation times between given gauges.
 
 ### Statistical analysis
-``StatisticalAnalyzer`` collects data and generates either a list or pandas DataFrame of the computed statistics. The statistics are
+``StatisticalAnalyzer`` instantiates the required analysis classes:
+- ``FloodWaveAnalyzer``: readies data related to flood waves in general
+- ``HighWaterLevelAnalyzer``: deals with the analysis of high waver level flood waves
+- ``SlopeAnalyzer``: calculates statistics of slope values
 
-* yearly and quarterly flood wave counts
-* yearly and quarterly propagation time statistics
-* low and high water level ratios
-* slope data, for which it utilizes an instance of ``SlopeCalculator``
+``StatCalculator`` is responsible for the resampling of data and the calculation of basic statistics.
 
 # Changelog
+- Added separate classes for each analysis type ([#45](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/45))
 - Added class for general flood wave filtering purposes ([#22](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/22))
 - Added graph filtering capabilities ([#20](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/20))
 - Moved wave extraction to separate module ([#20](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/20))
