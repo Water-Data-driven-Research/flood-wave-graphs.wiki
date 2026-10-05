@@ -1,4 +1,4 @@
-![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/8d4c74d4-e906-4791-ba4e-8968f27146c5)
+![Flood Wave Graph implementation diagram](https://github.com/user-attachments/assets/d98a611f-c69d-4f32-93be-125b14f372f3)
 
 # Description of classes
 ## Data handling
@@ -38,7 +38,7 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 
 ## Analysis
 ### Graphical analysis
-``FloodMapCreator`` constructs a weighted graph of given river sections, illustrating the number of flood waves between certain gauges.
+``ReducedFWGCreator`` constructs a graph between river sections called a reduced flood wave graph. The river sections are defined by boundary stations (stations between which the river section runs). The reduced flood wave graph is a flood wave graph which contains only those flood waves that make it all the way from one boundary station to a neighboring boundary station, for all neighboring boundary stations.
 
 ``PathAnalyzer`` counts flood waves and calculates propagation times between given gauges.
 
@@ -51,6 +51,7 @@ Results are saved into the member variables of ``FloodWaveInterface``.
 ``StatCalculator`` is responsible for the resampling of data and the calculation of basic statistics.
 
 # Changelog
+- Renamed `FloodMapCreator` to `ReducedFWGCreator`, and updated its description ([#75](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/75))
 - Added separate classes for each analysis type ([#45](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/45))
 - Added class for general flood wave filtering purposes ([#22](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/22))
 - Added graph filtering capabilities ([#20](https://github.com/Water-Data-driven-Research/flood-wave-graphs/issues/20))
